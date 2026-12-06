@@ -1,12 +1,12 @@
 {
   "meta": {
-    "last_updated": "2026-11-29T15:00:00+08:00",
+    "last_updated": "2026-12-06T17:05:00+08:00",
     "updated_by": "OpenClaw",
     "version": "1.1.0"
   },
-  "month": "2026-11",
-  "month_name": "2026年11月",
-  "summary": "11月上旬五行流转顺畅：金→水→木→火相生递进。金日黑/白/牛仔解禁，水日绿色系承接贵气，木日火色当旺，火日同气大吉。立冬（11/7）后气温骤降，中旬起最低气温个位数，冬装渐进。",
+  "month": "2026-12",
+  "month_name": "2026年12月",
+  "summary": "12月上旬寒潮入冬，武汉气温断崖式下跌（26°C→4°C仅两天）。五行方面：木火喜用神当头（12/6-12/9连四日木火日），中旬土金渐起但均有财色化解。全周穿搭核心：厚羽绒服+喜用神色彩内搭，室内脱外套即是五行主场。",
   "days": [
     { "date": "2026-10-01", "weekday": "周四", "ganzhi": "戊申", "element": "土", "family": "土", "color": "#E76F51", "recommend_family": "火", "recommend": "珊瑚粉/砖红" },
     { "date": "2026-10-02", "weekday": "周五", "ganzhi": "己酉", "element": "土", "family": "土", "color": "#E76F51", "recommend_family": "火", "recommend": "西瓜红" },
@@ -74,6 +74,13 @@
     { "date": "2026-12-03", "weekday": "周四", "ganzhi": "辛亥", "element": "金", "family": "金", "color": "#E76F51", "recommend_family": "火", "recommend": "蜜桃橘/珊瑚粉" },
     { "date": "2026-12-04", "weekday": "周五", "ganzhi": "壬子", "element": "水", "family": "水", "color": "#2D6A4F", "recommend_family": "木", "recommend": "森林绿/橄榄绿" },
     { "date": "2026-12-05", "weekday": "周六", "ganzhi": "癸丑", "element": "水", "family": "水", "color": "#2D6A4F", "recommend_family": "木", "recommend": "橄榄绿/墨绿" },
-    { "date": "2026-12-06", "weekday": "周日", "ganzhi": "甲寅", "element": "木", "family": "木", "color": "#E76F51", "recommend_family": "火", "recommend": "砖红/珊瑚粉" }
+    { "date": "2026-12-06", "weekday": "周日", "ganzhi": "甲寅", "element": "木", "family": "木", "color": "#E76F51", "recommend_family": "火", "recommend": "砖红/珊瑚粉" },
+    { "date": "2026-12-07", "weekday": "周一", "ganzhi": "乙卯", "element": "木", "family": "木", "color": "#2D6A4F", "recommend_family": "木", "recommend": "森林绿/橄榄绿" },
+    { "date": "2026-12-08", "weekday": "周二", "ganzhi": "丙辰", "element": "火", "family": "火", "color": "#E76F51", "recommend_family": "火", "recommend": "珊瑚红/砖红" },
+    { "date": "2026-12-09", "weekday": "周三", "ganzhi": "丁巳", "element": "火", "family": "火", "color": "#E76F51", "recommend_family": "火", "recommend": "蜜桃橘/珊瑚粉" },
+    { "date": "2026-12-10", "weekday": "周四", "ganzhi": "戊午", "element": "土", "family": "土", "color": "#2D6A4F", "recommend_family": "木", "recommend": "森林绿/橄榄绿" },
+    { "date": "2026-12-11", "weekday": "周五", "ganzhi": "己未", "element": "土", "family": "土", "color": "#2D6A4F", "recommend_family": "木", "recommend": "橄榄绿/苔绿" },
+    { "date": "2026-12-12", "weekday": "周六", "ganzhi": "庚申", "element": "金", "family": "金", "color": "#E76F51", "recommend_family": "火", "recommend": "砖红/酒红" },
+    { "date": "2026-12-13", "weekday": "周日", "ganzhi": "辛酉", "element": "金", "family": "金", "color": "#E76F51", "recommend_family": "火", "recommend": "珊瑚粉/蜜桃橘" }
   ]
 }
