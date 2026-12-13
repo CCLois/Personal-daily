@@ -1,6 +1,6 @@
 {
   "meta": {
-    "last_updated": "2026-12-06T17:05:00+08:00",
+    "last_updated": "2026-12-13T15:05:00+08:00",
     "updated_by": "OpenClaw",
     "version": "1.1.0"
   },
@@ -82,5 +82,14 @@
     { "date": "2026-12-11", "weekday": "周五", "ganzhi": "己未", "element": "土", "family": "土", "color": "#2D6A4F", "recommend_family": "木", "recommend": "橄榄绿/苔绿" },
     { "date": "2026-12-12", "weekday": "周六", "ganzhi": "庚申", "element": "金", "family": "金", "color": "#E76F51", "recommend_family": "火", "recommend": "砖红/酒红" },
     { "date": "2026-12-13", "weekday": "周日", "ganzhi": "辛酉", "element": "金", "family": "金", "color": "#E76F51", "recommend_family": "火", "recommend": "珊瑚粉/蜜桃橘" }
+  ]
+}
+ "date": "2026-12-14", "weekday": "周一", "ganzhi": "壬戌", "element": "水", "family": "水", "color": "#2D6A4F", "recommend_family": "木", "recommend": "森林绿/橄榄绿" },
+    { "date": "2026-12-15", "weekday": "周二", "ganzhi": "癸亥", "element": "水", "family": "水", "color": "#2D6A4F", "recommend_family": "木", "recommend": "橄榄绿/墨绿" },
+    { "date": "2026-12-16", "weekday": "周三", "ganzhi": "甲子", "element": "金", "family": "金", "color": "#E76F51", "recommend_family": "火", "recommend": "砖红/酒红" },
+    { "date": "2026-12-17", "weekday": "周四", "ganzhi": "乙丑", "element": "金", "family": "金", "color": "#E76F51", "recommend_family": "火", "recommend": "珊瑚红/砖红" },
+    { "date": "2026-12-18", "weekday": "周五", "ganzhi": "丙寅", "element": "火", "family": "火", "color": "#E76F51", "recommend_family": "火", "recommend": "正红/珊瑚红" },
+    { "date": "2026-12-19", "weekday": "周六", "ganzhi": "丁卯", "element": "火", "family": "火", "color": "#E76F51", "recommend_family": "火", "recommend": "蜜桃橘/珊瑚粉" },
+    { "date": "2026-12-20", "weekday": "周日", "ganzhi": "戊辰", "element": "木", "family": "木", "color": "#E76F51", "recommend_family": "火", "recommend": "砖红/酒红" }
   ]
 }
