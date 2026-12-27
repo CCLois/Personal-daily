@@ -1,6 +1,6 @@
 {
   "meta": {
-    "last_updated": "2026-12-20T15:05:00+08:00",
+    "last_updated": "2026-12-27T15:05:00+08:00",
     "updated_by": "OpenClaw",
     "version": "1.1.0"
   },
@@ -95,6 +95,13 @@
     { "date": "2026-12-24", "weekday": "周四", "ganzhi": "壬申", "element": "金", "family": "金", "color": "#E76F51", "recommend_family": "火", "recommend": "正红/砖红" },
     { "date": "2026-12-25", "weekday": "周五", "ganzhi": "癸酉", "element": "金", "family": "金", "color": "#E76F51", "recommend_family": "火", "recommend": "珊瑚粉/酒红" },
     { "date": "2026-12-26", "weekday": "周六", "ganzhi": "甲戌", "element": "火", "family": "火", "color": "#E76F51", "recommend_family": "火", "recommend": "西瓜红/正红" },
-    { "date": "2026-12-27", "weekday": "周日", "ganzhi": "乙亥", "element": "火", "family": "火", "color": "#E76F51", "recommend_family": "火", "recommend": "砖红/珊瑚粉" }
+    { "date": "2026-12-27", "weekday": "周日", "ganzhi": "乙亥", "element": "火", "family": "火", "color": "#E76F51", "recommend_family": "火", "recommend": "砖红/珊瑚粉" },
+    { "date": "2026-12-28", "weekday": "周一", "ganzhi": "丙子", "element": "水", "family": "水", "color": "#2D6A4F", "recommend_family": "木", "recommend": "森林绿/松石绿" },
+    { "date": "2026-12-29", "weekday": "周二", "ganzhi": "丁丑", "element": "水", "family": "水", "color": "#2D6A4F", "recommend_family": "木", "recommend": "橄榄绿/苔绿" },
+    { "date": "2026-12-30", "weekday": "周三", "ganzhi": "戊寅", "element": "土", "family": "土", "color": "#E76F51", "recommend_family": "火", "recommend": "珊瑚红/蜜桃橘" },
+    { "date": "2026-12-31", "weekday": "周四", "ganzhi": "己卯", "element": "土", "family": "土", "color": "#E76F51", "recommend_family": "火", "recommend": "砖红/橘红" },
+    { "date": "2027-01-01", "weekday": "周五", "ganzhi": "庚辰", "element": "金", "family": "金", "color": "#E76F51", "recommend_family": "火", "recommend": "正红/酒红" },
+    { "date": "2027-01-02", "weekday": "周六", "ganzhi": "辛巳", "element": "金", "family": "金", "color": "#E76F51", "recommend_family": "火", "recommend": "珊瑚粉/砖红" },
+    { "date": "2027-01-03", "weekday": "周日", "ganzhi": "壬午", "element": "木", "family": "木", "color": "#2D6A4F", "recommend_family": "木", "recommend": "森林绿/橄榄绿" }
   ]
 }
